@@ -1,46 +1,33 @@
 <!DOCTYPE html>
-<html>
+<html lang="uk">
 <head>
-    <title>Мій сайт</title>
-    <style>
-        body {
-            background: #0f172a;
-            color: white;
-            text-align: center;
-            font-family: Arial;
-        }
-        img {
-            width: 300px;
-            border-radius: 15px;
-        }
-        button {
-            padding: 10px 20px;
-            background: #22c55e;
-            border: none;
-            color: white;
-            font-size: 16px;
-            cursor: pointer;
-        }
-    </style>
-</head>
-<body>
+<meta charset="UTF-8">
+<title>Кібербезпека</title>
 
-    <h1>💻 Кібербезпека</h1>
-    <p>Захищай свої дані в інтернеті!</p>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0b1a2f;
+    color: white;
+}
 
-    <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87">
+header {
+    background: #122b4a;
+    padding: 30px;
+    text-align: center;
+}
 
-    <br><br>
+section {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
 
-    <button onclick="showMessage()">Натисни</button>
+h1, h2 {
+    color: #4fc3f7;
+}
 
-    <p id="msg"></p>
-
-    <script>
-        function showMessage() {
-            document.getElementById("msg").innerText = "🔒 Не передавай паролі!";
-        }
-    </script>
-
-</body>
-</html>
+img {
+    width: 100%;
+    margin: 20px
