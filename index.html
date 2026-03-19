@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Мій сайт</title>
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+        }
+        img {
+            width: 300px;
+            border-radius: 15px;
+        }
+        button {
+            padding: 10px 20px;
+            background: #22c55e;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>💻 Кібербезпека</h1>
+    <p>Захищай свої дані в інтернеті!</p>
+
+    <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87">
+
+    <br><br>
+
+    <button onclick="showMessage()">Натисни</button>
+
+    <p id="msg"></p>
+
+    <script>
+        function showMessage() {
+            document.getElementById("msg").innerText = "🔒 Не передавай паролі!";
+        }
+    </script>
+
+</body>
+</html>
